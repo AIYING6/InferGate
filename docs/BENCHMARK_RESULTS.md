@@ -381,9 +381,9 @@ The repository has a Clang/LLVM source-based gate over every standalone unit-tes
 
 | Metric | Current | CI minimum |
 | --- | ---: | ---: |
-| Lines | **73.43%** | **70%** |
-| Functions | **85.23%** | **80%** |
-| Branches | **56.40%** | **50%** |
+| Lines | **74.23%** | **70%** |
+| Functions | **84.64%** | **80%** |
+| Branches | **58.76%** | **50%** |
 
 `bash scripts/run_coverage.sh build-coverage` writes `report.txt`, `summary.json`, and LLVM coverage warnings, and exits non-zero when a threshold regresses. The GitHub Actions `production-library-coverage` job runs the same gate.
 

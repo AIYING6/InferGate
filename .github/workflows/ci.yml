@@ -219,7 +219,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install build dependencies
-        run: sudo apt-get update && sudo apt-get install -y libssl-dev ninja-build
+        run: sudo apt-get update && sudo apt-get install -y libssl-dev ninja-build clang llvm
       - name: Run production-library coverage gate
         env:
           COVERAGE_MIN_LINES: "70"
