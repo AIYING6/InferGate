@@ -1,0 +1,8 @@
+{
+  "name": "infergate",
+  "version-string": "1.9.0",
+  "description": "C++20 OpenAI-compatible LLM inference gateway on the NebulaRPC runtime",
+  "dependencies": [
+    "openssl"
+  ]
+}

@@ -1,0 +1,28 @@
+/build/
+/build-*/
+/.cache/
+/.vscode/settings.json
+compile_commands.json
+*.log
+*.pid
+*.sst
+*.sst.bloom
+*.bloom
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+core
+core.*
+.DS_Store
+
+# Generated validation / benchmark outputs. Keep only the policy README.
+/benchmarks/out/
+
+/benchmark-output/
+
+/.external/
+
+# Python bytecode from local py_compile / tooling.
+__pycache__/
+*.pyc

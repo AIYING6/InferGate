@@ -1,0 +1,22 @@
+{
+  "lease_ttl_ms": 5000,
+  "backends": [
+    {
+      "backend_id": "backend-a",
+      "host": "127.0.0.1",
+      "port": 19100,
+      "models": ["demo-model"],
+      "capacity": 8,
+      "max_context_tokens": 8192,
+      "max_output_tokens": 2048,
+      "supports_streaming": true,
+      "supports_tools": false,
+      "kv_cache_capacity_tokens": 65536,
+      "kv_cache_used_tokens": 8192,
+      "cached_prefixes": [],
+      "lifecycle": "Ready",
+      "health": "Healthy",
+      "circuit": "Closed"
+    }
+  ]
+}

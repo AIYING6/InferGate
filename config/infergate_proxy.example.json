@@ -1,0 +1,38 @@
+{
+  "listen_port": 8080,
+  "backend": {
+    "host": "127.0.0.1",
+    "port": 9001
+  },
+  "drain_secs": 30,
+  "stream_high_water_mark": 262144,
+  "stream_hard_limit": 1048576,
+  "mode": "direct",
+  "backend_request_timeout_ms": 30000,
+  "backend_connections_per_endpoint": 4,
+  "frontend_io_threads": 2,
+  "backend_io_threads": 2,
+  "console_access_log": false,
+  "idempotency": {
+    "enabled": true,
+    "max_entries": 4096,
+    "running_ttl_secs": 120,
+    "done_ttl_secs": 600
+  },
+  "auth": {
+    "jwt_hs256_secret": ""
+  },
+  "redis": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 6379,
+    "password": "",
+    "database": 0,
+    "key_prefix": "infergate",
+    "rate_limit_rps": 0,
+    "pool_size": 4,
+    "worker_threads": 4,
+    "queue_capacity": 1024
+  },
+  "telemetry_jsonl_path": ""
+}
